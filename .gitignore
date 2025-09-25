@@ -1,4 +1,13 @@
-# .gitignore
+# Node / React
+node_modules/
+build/
+dist/
+
+# Firebase / Google
 *.json
 .env
-node_modules/
+
+# Python / Flask
+__pycache__/
+*.pyc
+*.pyo
